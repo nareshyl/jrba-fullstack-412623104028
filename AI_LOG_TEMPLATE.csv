@@ -1,0 +1,12 @@
+S.No,Task,AI tool,Prompt I typed (copy exactly),What the AI gave (1-2 lines),How I checked it,Correct? (Yes/Partly/No)
+1,Task 1,ChatGPT,[Paste the exact prompt you actually used],[Summarize the response],[Record the query/test you ran], [Choose]
+2,Task 2,ChatGPT,[Paste the exact prompt you actually used],[Summarize the response],[Record the request/security test you ran], [Choose]
+3,Task 3,ChatGPT,[Paste the exact prompt you actually used],[Summarize the response],[Record browser/Network verification], [Choose]
+4,Task 4,ChatGPT,[Paste the exact prompt you actually used],[Summarize the response],[Record failing-then-passing test], [Choose]
+5,Task 4,ChatGPT,[Paste the exact prompt you actually used],[Summarize the response],[Record test result], [Choose]
+6,Task 4,ChatGPT,[Paste the exact prompt you actually used],[Summarize the response],[Record test result], [Choose]
+
+Reflection (write your own honest three lines):
+Where AI helped most:
+One mistake or weak answer I caught:
+What I will do differently next time:
