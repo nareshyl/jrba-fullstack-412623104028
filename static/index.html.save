@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b2b">
+  <title>Aadukalam Sports Arena | Book a Court</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div><p class="eyebrow">SALEM · TAMIL NADU</p><h1>Aadukalam <span>Sports Arena</span></h1></div>
+      <span class="open-pill">● Open 6 AM – 10 PM</span>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div><p class="eyebrow">PLAY MORE. BOOK SMARTER.</p><h2>Your game,<br>your time.</h2>
+      <p>Choose a court, find your slot and reserve it in a few clicks.</p></div>
+      <div class="hero-mark" aria-hidden="true">A<span>+</span></div>
+    </section>
+    <div id="message" class="message" role="status" aria-live="polite"></div>
+    <section class="panel account-panel">
+      <div class="section-heading"><div><p class="eyebrow">YOUR ACCOUNT</p><h2>Welcome to the arena</h2></div></div>
+      <p id="user-info" class="muted">Log in or create an account to book a court.</p>
+      <button id="logout-btn" class="button button-light hidden" type="button">Log out</button>
+      <div id="auth-forms" class="auth-grid">
+        <form id="login-form" class="form-card">
+          <h3>Log in</h3>
+          <label for="login-email">Email</label><input id="login-email" type="email" required autocomplete="username">
+          <label for="login-password">Password</label><input id="login-password" type="password" required autocomplete="current-password">
+          <button class="button" type="submit">Log in</b
