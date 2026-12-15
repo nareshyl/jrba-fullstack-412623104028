@@ -73,15 +73,3 @@ GitHub Actions runs both suites on every push and pull request.
 
 **Free-hosting note:** a local SQLite file on an ephemeral free instance may be reset after restart/redeploy. The supplied seed data is re-created when the database file is absent. Use persistent storage or a managed database for a real service.
 
-## Git workflow expected by the assessment
-
-Commit the starter pricing files before changing them, then create a separate `Fix:` commit with a test for each of the six quote bugs. This project contains the corrected implementation; if reproducing the assessment's required history, use the original starter versions from the supplied PDF/ZIP as the first commit and apply each fix in its own commit. Do not invent commit history after the fact.
-
-## Before submission
-
-- Rename the GitHub repository to `jrba-fullstack-<RegisterNumber>` and make it public.
-- Confirm the latest Actions run is green.
-- Add your real live URL to this README.
-- Complete the report and AI log using your actual screenshots, prompts and verification steps.
-- Share the Google Drive folder as Anyone with the link – Viewer.
-- Do not push after the assessment deadline.
